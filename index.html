@@ -1599,8 +1599,8 @@
                     <a href="#projects" class="btn-primary">View Projects →</a>
                     <a href="#contact" class="btn-secondary">Get in Touch</a>
                 </div>
-                <a href="./Mohammed_Aashif_Resume_TCS.pdf" class="resume-dl" id="dl-resume"
-                    download="Mohammed_Aashif_Resume_TCS.pdf">
+                <a href="./Mohammed_Aashif_Resume.pdf" class="resume-dl" id="dl-resume"
+                    download="Mohammed_Aashif_Resume.pdf">
                     ⬇ Download Resume
                 </a>
                 <div class="hero-stats">
@@ -1688,8 +1688,8 @@
                             2025</strong> and got shortlisted in the Top 20 at Smart India Hackathon 2024.</p>
                     <p>When I'm not building, I'm grinding LeetCode — <strong>500+ problems</strong> and counting. Not
                         stopping till it hits 1000.</p>
-                    <a href="./Mohammed_Aashif_Resume_TCS.pdf" class="resume-dl" id="dl-resume2"
-                        download="Mohammed_Aashif_Resume_TCS.pdf">⬇ Download My
+                    <a href="./Mohammed_Aashif_Resume.pdf" class="resume-dl" id="dl-resume2"
+                        download="Mohammed_Aashif_Resume.pdf">⬇ Download My
                         Resume</a>
                 </div>
                 <div class="terminal reveal" style="transition-delay:.2s">
@@ -2452,7 +2452,7 @@
         //  RESUME DOWNLOAD
         //  Put the PDF next to this HTML file or update this path.
         // ══════════════════════════════════════════════
-        const RESUME_PDF = './Mohammed_Aashif_Resume_TCS.pdf';
+        const RESUME_PDF = './Mohammed_Aashif_Resume.pdf';
 
         ['dl-resume', 'dl-resume2'].forEach(id => {
             const btn = document.getElementById(id);
@@ -2460,7 +2460,7 @@
                 btn.addEventListener('click', (e) => {
                     if (!RESUME_PDF) {
                         e.preventDefault();
-                        alert('Resume PDF is missing. Add Mohammed_Aashif_Resume_TCS.pdf to the same folder as code.html or update the RESUME_PDF path.');
+                        alert('Resume PDF is missing. Add Mohammed_Aashif_Resume.pdf to the same folder as code.html or update the RESUME_PDF path.');
                     }
                 });
             }
